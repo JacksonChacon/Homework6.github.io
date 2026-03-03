@@ -1,0 +1,42 @@
+/* Color Palette
+#0f5e5e - color 1
+#12727d - color 2
+#fef9f5 - color 3
+#fcb886 - color 4
+#894329 - color 5
+
+/* Global styles 
+------------------------------------*/
+body {
+    background:#fcb886;
+    font-family: Mono Cascadia 1em
+}
+h1 {
+    font-family: Oswald 2em
+}
+h2 {
+    font-family: Oswald 1.5em
+}
+
+
+/* Header & Footer 
+------------------------------------*/
+header{
+    background:#0f5e5e;
+}
+footer{
+    background:#0f5e5e;
+}
+
+
+/* Work Experience
+------------------------------------*/
+#work {
+    background:#12727d;
+}
+
+/* Education
+------------------------------------*/
+#education {
+    background:#12727d;
+}
